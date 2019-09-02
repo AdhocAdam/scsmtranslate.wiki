@@ -2,6 +2,7 @@ To enable the connector leverage Azure Translation, you'll need a Translation AP
 
 1. Sign into https://portal.azure.com with the credentials/account you'll use to create the service.
 2. Create a New Resource, searching for "Translator Text" and choosing Create.
+3. Name your new Translator service, place into a current or new Resource Group, and finally choose your pricing tier. At the time of this publication, Microsoft charges per the number of characters translated. To better quantify this, a 30 page document has about 17,000 characters and the seven Harry Potter books combined total about 60 million characters.*
 3. Once it's been provisioned, head into said resource and view the "Keys" section
 
 [[https://github.com/AdhocAdam/scsmtranslate/blob/master/screenshots/acsSetup01.png|alt=createCogSvc]]
@@ -63,3 +64,5 @@ if ($detectedLanguage.isTranslationSupported -eq $true)
     Get-AzureEmailTranslation -TextToTranslate $statement -SourceLanguage "$($detectedLanguage.language)" -TargetLanguage "es"
 }
 ```
+
+*Source Material provided by Microsoft [here](https://www.microsoft.com/en-us/translator/business/faq/)
