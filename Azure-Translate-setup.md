@@ -3,6 +3,7 @@ To enable the connector leverage Azure Translation, you'll need a Translation AP
 1. Sign into https://portal.azure.com with the credentials/account you'll use to create the service.
 2. Create a New Resource, searching for "Translator Text" and choosing Create.
 
+[[https://github.com/AdhocAdam/scsmtranslate/blob/master/screenshots/acsSetup01.png|alt=createCogSvc]]
 
 Take the following PowerShell functions that enable translation between languages. In the first function, we identify the source language to use as an input to the second function that is responsible for the translation. In this example, we'll convert the English statement of "Just let me know when you are available and I will call you" to Spanish.
 
