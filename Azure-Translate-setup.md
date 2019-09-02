@@ -65,4 +65,5 @@ if ($detectedLanguage.isTranslationSupported -eq $true)
 }
 ```
 
-*Source Material provided by Microsoft [here](https://www.microsoft.com/en-us/translator/business/faq/)
+*Sources  
+[Microsoft Translator FAQ](https://www.microsoft.com/en-us/translator/business/faq/)
