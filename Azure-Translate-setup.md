@@ -1,0 +1,1 @@
+To enable the connector leverage Azure Translation, you'll need a Translation API setup. The following will walk you through this brief setup and how you can test the service outside of the management pack to make sure all is working.
