@@ -79,7 +79,7 @@ Site                     :
 
 Now, the question that almost inevitably follows this kind of example is "why" or "how" is the Common.dll there? It's much easier than you'd think, because when you attempt to import just the Workflows.dll. PowerShell throws a very telling error message.
 
-<span style="color:red">
+```powershell
 New-Object : Exception calling ".ctor" with "0" argument(s): "Could not load file or assembly 'Microsoft.EnterpriseManagement.Common, Version=7.0.5000.0, 
 Culture=neutral, PublicKeyToken=31bf3856ad364e35' or one of its dependencies. The system cannot find the file specified."
 At line:14 char:17
@@ -87,6 +87,6 @@ At line:14 char:17
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : InvalidOperation: (:) [New-Object], MethodInvocationException
     + FullyQualifiedErrorId : ConstructorInvokedThrowException,Microsoft.PowerShell.Commands.NewObjectCommand
-</span>
+```
 
 The properties of this New-Object are interesting to say the least - as you can now see a 1 to 1 match of those Workflow Parameters for DataItem, InstanceId, TemplateID, PrimaryUserList, and PrimaryUserRelationships. Looking at the MP's XML again, depending on how you pick your users in the Subscription UI of the console - some you hard define and others you pick the relationship. What's interesting here is that the PrimaryUserList is GUIDs whereas the PrimaryUserRelationships are...well something else? Not entirely sure. Anyway, we're more interested in the GUIDs anyway because when it comes to PowerShell, SMLets or C# we should be able to lookup an object by its GUID without having to know the class. From there, swing over and grab the User's Email and Locale.
