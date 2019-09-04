@@ -65,5 +65,8 @@ if ($detectedLanguage.isTranslationSupported -eq $true)
 }
 ```
 
+This returns
+> Sólo avísame cuando estés disponible y te llamaré
+
 *Sources  
 [Microsoft Translator FAQ](https://www.microsoft.com/en-us/translator/business/faq/)
