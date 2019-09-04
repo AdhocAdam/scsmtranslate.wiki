@@ -1,4 +1,4 @@
-To enable the connector leverage Azure Translation, you'll need a Translation API setup. The following will walk you through this brief setup and how you can test the service outside of the management pack to make sure all is working.
+To enable the notifier the ability to leverage Azure Translation, you'll need a Translation API setup. The following will walk you through this brief setup and how you can test the service outside of the management pack to make sure all is working.
 
 1. Sign into https://portal.azure.com with the credentials/account you'll use to create the service.
 2. Create a New Resource, searching for "Translator Text" and choosing Create.
