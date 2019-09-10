@@ -65,7 +65,10 @@ if ($detectedLanguage.isTranslationSupported -eq $true)
 }
 ```
 
-This returns
+In this example, the English statement of
+> Just let me know when you are available and I will call you
+
+Returns the following in Spanish
 > Sólo avísame cuando estés disponible y te llamaré
 
 *Sources  
